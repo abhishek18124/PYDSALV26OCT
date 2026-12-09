@@ -11,6 +11,8 @@ arr = [int(input()) for _ in range(n)]
 lo, hi = 0, 1e7
 ans = 0
 
+# time : O(50 * n )
+
 for _ in range(50):
     mid = (lo + hi) / 2
     # check if we can cut >= k pieces of len mid
